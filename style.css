@@ -1,0 +1,83 @@
+/* Styling for Right-to-Left (RTL) context */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    direction: rtl; /* Set direction to Right-to-Left for Arabic */
+    text-align: right;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #007bff;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Input Field */
+#arabicNameInput {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /* Include padding in the element's total width and height */
+    font-size: 16px;
+    text-align: right;
+}
+
+/* Button Styling */
+#convertButton {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Green color */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+#convertButton:hover {
+    background-color: #1e7e34;
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #e9f7ef;
+    border: 1px dashed #28a745;
+    border-radius: 8px;
+}
+
+.result-box label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    text-align: left; /* Keep label text direction clear */
+}
+
+#englishNameOutput {
+    font-size: 22px;
+    color: #000;
+    font-weight: bold;
+    direction: ltr; /* Set result text direction to LTR for English */
+    text-align: left;
+    margin: 0;
+}
